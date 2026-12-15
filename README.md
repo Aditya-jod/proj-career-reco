@@ -275,7 +275,7 @@ User Text Input
 ### Prerequisites
 - Python 3.10+ (tested on 3.12.7)
 - Node.js 18+ and npm
-- MongoDB (local or Atlas)
+- MongoDB (local used for development)
 - Git
 
 ### Option 1: Quick Start (Windows PowerShell)
@@ -550,7 +550,3 @@ Building this system provided hands-on experience across the entire ML engineeri
 The system can be extended further with resume parsing for auto-filled assessments, multilingual support via SBERT's multilingual variants, a user feedback loop for continuous model improvement, and collaborative filtering based on similar student profiles. We believe this project shows how AI-powered tools can provide accessible, data-driven career guidance to students who would otherwise rely on generic advice or expensive counseling sessions.
 
 ---
-
-## License
-
-This project is developed as a college final-year project. Open source for educational purposes.
