@@ -83,6 +83,10 @@ data/processed/*
 !data/processed/.gitkeep
 
 
+#  ── ML Models & Cache ──────────────────────────────────────────
+models_clean/
+
+
 # ── Markdown docs (auto-generated) ───────────────────────────────
 reports/
 IMPLEMENTATION_SUMMARY.md
