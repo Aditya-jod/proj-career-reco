@@ -29,6 +29,8 @@ models/*.parquet
 models/*.feather
 *.pth
 *.h5
+models_clean/
+models_backup_demo/
 
 # Logs
 *.log
