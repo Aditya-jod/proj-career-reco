@@ -30,6 +30,8 @@ models/*.feather
 *.pth
 *.h5
 
+models_backup_demo/
+
 # Logs
 *.log
 logs/
